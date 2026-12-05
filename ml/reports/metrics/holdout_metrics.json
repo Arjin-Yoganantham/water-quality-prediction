@@ -1,0 +1,75 @@
+{
+  "evaluation_method": "stratified holdout test set; not used for model selection",
+  "dataset_records": 3276,
+  "training_records": 2620,
+  "test_records": 656,
+  "test_size": 0.2,
+  "random_state": 42,
+  "selected_model": "Decision Tree",
+  "selection_method": "highest mean 5-fold stratified cross-validation F1-score on the training split",
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 0.6097560975609756,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "roc_auc": 0.548115234375,
+      "confusion_matrix": [
+        [
+          400,
+          0
+        ],
+        [
+          256,
+          0
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "Non-potable (0)",
+        "Potable (1)"
+      ]
+    },
+    "Decision Tree": {
+      "accuracy": 0.5960365853658537,
+      "precision": 0.48132780082987553,
+      "recall": 0.453125,
+      "f1_score": 0.46680080482897385,
+      "roc_auc": 0.5703125,
+      "confusion_matrix": [
+        [
+          275,
+          125
+        ],
+        [
+          140,
+          116
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "Non-potable (0)",
+        "Potable (1)"
+      ]
+    },
+    "Random Forest": {
+      "accuracy": 0.663109756097561,
+      "precision": 0.6377952755905512,
+      "recall": 0.31640625,
+      "f1_score": 0.42297650130548303,
+      "roc_auc": 0.656630859375,
+      "confusion_matrix": [
+        [
+          354,
+          46
+        ],
+        [
+          175,
+          81
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "Non-potable (0)",
+        "Potable (1)"
+      ]
+    }
+  }
+}
