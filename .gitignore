@@ -1,0 +1,18 @@
+venv/
+__pycache__/
+*.pyc
+.env
+node_modules/
+dist/
+.pytest_cache/
+.vscode/
+.DS_Store
+
+# Generated model artifacts
+ml/models/*.joblib
+
+# Generated database
+database/*.db
+
+# Temporary files
+*.log
